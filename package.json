@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.2.0",
+    "nodemon": "^2.0.21"
+  },
+  "devDependencies": {
+    "@types/mysql": "^2.15.21"
+  },
+  "name": "tutow",
+  "version": "1.0.0",
+  "description": "Tutow is a web app that display tutorials for entertainement",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Alexandre Morel",
+  "license": "ISC"
+}

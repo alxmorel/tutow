@@ -1,0 +1,38 @@
+/* Footer */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100vw;
+    text-align: center;
+    color: white;
+    /* background-color: rgba(119, 101, 68, 0.651); */
+    background-color: black;
+}
+
+footer p {
+    padding: 0px 30px;
+}
+
+.footer-network {
+    font-size: 1.3em;
+}
+
+footer ul {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0;
+    width: 100vw;
+}
+
+footer ul li {
+    list-style-type: none;
+    margin: 15px;
+}
+
+ul li a {
+    /* text-decoration: none; */
+    color: white;
+}
+

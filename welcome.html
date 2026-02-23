@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Le Projet web</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/welcome.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ropa+Sans&display=swap" rel="stylesheet">
+    <script src="/components/cookieConsentModal.js"></script>
+    <script src="/components/signInModal.js"></script>
+    <script src="/components/signUpModal.js"></script>
+    <script src="/components/header.js"></script>
+    <script src="/components/footer.js"></script>
+    <link rel="stylesheet" href="css/tutow.css">
+    <link rel="stylesheet" href="/css/modal.css">
+    <link rel="stylesheet" href="/css/footer.css">
+</head>
+
+<body>
+    <cookies-modal-component></cookies-modal-component>
+    <sign-in-modal-component></sign-in-modal-component>
+    <sign-up-modal-component></sign-up-modal-component>
+
+
+    <div id="modal_inscription" class="modal">
+        <div class="modal-content">
+
+            <a href="#" class="close" onclick="closeInscriptionModal()"></a>
+
+            <div class="modal_top">
+                <h2>Inscription</h2>
+                <h3>Quelle est ta date de naissance ?</h3>
+                <div class="container_birth_date">
+                    <div class="btn_day">
+                        <div class="btn_day_hover"></div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                        </svg>
+                    </div>
+                    <div class="btn_month">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                        </svg>
+                    </div>
+                    <div class="btn_year">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                        </svg>
+                    </div>
+
+                </div>
+            </div>
+            <div class="modal-consent">
+                <p>En continuant, tu acceptes les
+                    <a target="_blank" rel="noopener noreferrer" href="#" class="class=" link_conditions"> Conditions
+                        d'utilisation</a> de Tutow et confirmes avoir
+                    lu les <a target="_blank" rel="noopener noreferrer" href="#" class="link_legal">Politique de
+                        confidentialité</a> de Tutow.
+                </p>
+            </div>
+            <div class="modal_bottom">
+                <span>Tu as déjà un compte ?
+                    <a onclick="openSignInModal()">Connexion</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <header-component></header-component>
+
+
+    <div class="search_tutow">
+        <div class="button_search" title="Rechercher sur Tutow">Search</div>
+        <input class="search_field" type="text" title="Rechercher sur Tutow"
+            placeholder="mode, fitness, art, jardinage, décoration, musique, voyage...">
+    </div>
+
+    <div class="start_tutow">
+        <a href="/tutow.html">
+            <div class="btn_go_tuto">
+                Débute l'experience
+            </div>
+        </a>
+    </div>
+
+    <section>
+        <h2>Bienvenue dans l'univers TUTOW</h2>
+
+        <div class="section_pitch" id="pitch1">
+            <img src="/assets/img/women_at_festival_900w.jpg"
+                alt="Image of happy young women dancing with friends at background in music festival">
+            <p>
+                l'application incontournable pour tous ceux qui cherchent à relever de nouveaux défis et à découvrir de
+                nouvelles compétences de manière facile et amusante!
+            </p>
+        </div>
+        <div class="section_pitch" id="pitch2">
+            <p>
+                TUTOW ne s'arrête pas seulement à vous fournir des tutoriels. Nous sommes une communauté passionnée par
+                la création et la réalisation de projets.
+            </p>
+            <img src="/assets/img/people_smiling_lunching.png"
+                alt="smiling friends making selfie outdoors cheerful people doing photo on smartphone outside happy men and women making facial expressions and hand gestures on bac">
+        </div>
+        <div class="section_pitch" id="pitch3">
+            <img src="/assets/img/happy_family_cooking.jpg"
+                alt="Learn How to Cook with all family mom dad children in a kitchen cooking vegetables">
+            <p>
+                Vous pouvez partager vos propres créations et tutoriels, interagir avec d'autres membres de la
+                communauté, donner votre avis et découvrir de nouvelles idées pour inspirer
+                votre créativité.
+            </p>
+        </div>
+        <div class="section_pitch" id="pitch4">
+            <p>
+                Notre application est conçue pour vous faciliter la vie. Vous pouvez choisir parmi une variété de
+                catégories, y compris l'artisanat, la cuisine, la mode, la beauté et bien plus encore. Avec TUTOW, vous
+                pouvez apprendre de nouvelles compétences en quelques minutes tout en vous amusant.
+            </p>
+            <div class="pitch4_imgs">
+                <div id="pitch4__img1" style="background-image: url(/assets/img/lumberjack_in_the_hood-612x612.jpg)">
+                </div>
+                <div id="pitch4__img2" style="background-image: url(/assets/img/cook_vegetables.jpg)"></div>
+                <div id="pitch4__img3"
+                    style="background-image: url(/assets/img/la-revolution-de-la-photographie-de-mode-des-annees-90-selon-claudia-schiffer-fr.jpg)">
+                </div>
+                <div id="pitch4__img4" style="background-image: url(/assets/img/lumberjack_in_the_hood-612x612.jpg)">
+                </div>
+            </div>
+        </div>
+        <div class="section_pitch" id="pitch5">
+            <p>
+                Nous sommes convaincus que l'apprentissage devrait être amusant et facile, c'est pourquoi nous avons
+                créé
+                TUTOW pour vous permettre d'apprendre en regardant des vidéos courtes et interactives. Rejoignez-nous
+                dès
+                maintenant et découvrez comment TUTOW peut vous aider à réaliser vos passions et à libérer votre
+                créativité!
+            </p>
+        </div>
+    </section>
+
+    <footer-component></footer-component>
+
+    <script src="/js/welcome.js"></script>
+    <script src="/js/modal.js"></script>
+</body>
+
+</html>

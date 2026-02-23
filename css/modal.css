@@ -1,0 +1,445 @@
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes fade-out {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+.tutow_input {
+    border-radius: 10px;
+    background-color: #d3d3d329;
+    border: 1px solid rgba(22, 24, 35, 0.12);
+    padding-inline-start: 12px;
+    color: rgb(22, 24, 35);
+    line-height: 100%;
+    outline: none;
+    font-size: 16px;
+    height: 44px;
+    caret-color: rgb(254, 44, 85);
+    padding-inline-end: unset;
+}
+
+
+
+/* close modal icon */
+.close {
+    position: absolute;
+    right: 30px;
+    top: 25px;
+    width: 32px;
+    height: 32px;
+    opacity: 0.3;
+}
+
+.close:hover {
+    opacity: 1;
+}
+
+.close:before,
+.close:after {
+    position: absolute;
+    left: 15px;
+    content: ' ';
+    height: 33px;
+    width: 2px;
+    background-color: #333;
+}
+
+.close:before {
+    transform: rotate(45deg);
+}
+
+.close:after {
+    transform: rotate(-45deg);
+}
+
+/* End close modal icon */
+
+
+
+#modalBtn {
+    margin-top: 150px;
+}
+
+/* The Modal (background) */
+
+
+
+.modal {
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+    position: fixed;
+    z-index: 100000;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.333);
+}
+
+
+/* Modal Content */
+.modal-content,
+.myModal-content {
+    position: absolute;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: 0;
+    background-color: #fefefe;
+    margin-right: 0;
+    margin-left: 0;
+    padding: 5px 20px;
+    width: 100%;
+    border: unset;
+    text-align: center;
+}
+
+.modal-content {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-evenly; */
+    top: 10vh;
+    max-height: 693px;
+    min-height: 439px;
+    height: 80%;
+    width: 430px;
+    border-radius: 15px;
+}
+
+#myModal .myModal-content {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.modal_top {
+    display: flex;
+    padding-top: 50px;
+    height: 90%;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal_top button {
+    margin-bottom: 1em;
+    padding: 12px;
+    font-size: .9em;
+    font-weight: 700;
+    background-color: transparent;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    cursor: pointer;
+
+}
+
+.modal-consent {
+    display: flex;
+    justify-content: center;
+}
+
+.modal-consent p {
+    font-size: .7em;
+    color: #a0a0a0;
+    letter-spacing: normal;
+    width: 80%;
+    text-align: center;
+}
+
+.modal-consent a {
+    text-decoration: none;
+    color: #333;
+}
+
+.modal-consent a:hover {
+    text-decoration: underline
+}
+
+.modal_bottom {
+    border-top: 1px solid rgba(22, 24, 35, 0.12);
+    height: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal_bottom span a {
+    color: rgb(251, 153, 5);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal_bottom span a:hover {
+    text-decoration: underline;
+}
+
+.modal-btn-bottom {
+    margin-top: 0px;
+    height: 20%;
+}
+
+.modal-btn-bottom span {
+    margin-right: 50px;
+    cursor: pointer;
+}
+
+.modal-btn-bottom span:hover,
+.modal-btn-bottom span:focus {
+    color: rgb(180, 180, 180);
+    cursor: pointer;
+}
+
+.modal-btn-bottom .btn-allow {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    font-size: 1.2em;
+}
+
+/* The Close Button */
+.modal-btn-bottom .btn-allow:hover {
+    background-color: rgba(119, 101, 68, 0.651);
+    color: white;
+}
+
+/* Modal inscription */
+#modal_inscription .modal_top button {
+    margin-bottom: 0;
+}
+
+#modal_inscription .form_container {
+    flex: 1 1 0%;
+    overflow: auto;
+}
+
+/* ::webkit-scrollbar-track {
+    width: ;
+}  */
+
+html *::-webkit-scrollbar {
+    border-radius: 0;
+    width: 8px;
+}
+
+html *::-webkit-scrollbar-thumb {
+    border-radius: 4px;
+    background-color: rgba(22, 24, 35, .06);
+}
+
+html *::-webkit-scrollbar-track {
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.container_birth_date h4 {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.container_birth_date_btn {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+}
+
+.container_birth_date_btn .btn {
+    width: 100%;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1em;
+    background-color: #d3d3d329;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.container_birth_date_btn .btn span {
+    color: #777777;
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    width: 35%;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    width: 100%;
+    max-height: 300px;
+    background-color: #f4f3f3;
+    border-radius: 10px;
+    overflow: auto;
+    flex-direction: column;
+    z-index: 2;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 12px;
+    cursor: pointer;
+}
+
+.dropdown-content span {
+    padding: 5px 0px;
+}
+
+.dropdown-content span:hover {
+    background-color: #e8e8e8;
+}
+
+.birth_date_text {
+    margin-top: 5px;
+    text-align: left;
+}
+
+.birth_date_text span {
+    font-size: 0.9em;
+    letter-spacing: normal;
+    color: #777777;
+}
+
+.container_telephone .link_tel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.link_tel a {
+    text-decoration: none;
+    color: #333;
+}
+
+.link_tel a:hover {
+    text-decoration: underline;
+    color: #333;
+}
+
+
+.container_telephone_inputs {
+    display: none;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.container_telephone_inputs .phone_input,
+.container_email_inputs .phone_input {
+    display: flex;
+    align-items: center;
+}
+
+.container_email_inputs {
+    display: none;
+    flex-direction: column;
+    gap: 1em;
+}
+
+svg {
+    pointer-events: none;
+}
+
+.phone_input_prefix {
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 44px;
+    cursor: pointer;
+    z-index: 1;
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    border-right: 0 !important;
+    background-color: #d3d3d329 !important;
+}
+
+.phone_input_numero {
+    display: flex;
+    justify-content: space-evenly;
+    border: 1px solid #e8e8e8;
+    width: 65%;
+    height: 44px;
+    border-radius: 10px;
+    font-size: 1em;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.phone_input_numero input {
+    width: 100%;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-size: 1em;
+}
+
+.btn_network {
+    width: 80%;
+}
+
+.code_phone_input {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 44px;
+    width: 100%;
+}
+
+.code_phone_input .code_phone {
+    width: 65%;
+    text-align: center;
+    height: 44px;
+    border-radius: 10px;
+    font-size: 1em;
+    border: 1px solid #d3d3d39a;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-right: 0;
+}
+
+.code_phone_input .envoyer_code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d3d3d39a;
+    width: 35%;
+    height: 44px;
+    border-radius: 10px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    letter-spacing: normal;
+    line-height: 1em;
+    cursor: pointer;
+    background-color: #d3d3d329;
+}
+
+.code_phone_input .envoyer_code:hover {
+    background-color: #d3d3d34a;
+}
+
+.code_phone_input .envoyer_code:active {
+    background-color: #0000003d;
+}
+
+.show {
+    display: flex;
+}
+
+.open {
+    display: flex;
+    /* animation: fade-in 500ms forwards; */
+}

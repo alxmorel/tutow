@@ -1,0 +1,192 @@
+<template id="tutorial-template">
+
+    <style>
+        .container_tuto {
+            display: flex;
+            gap: 1em;
+            width: 100%;
+            padding: 15px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(218, 165, 32, 0.336);
+        }
+
+        .container_tuto_photo img {
+            border-radius: 50px;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        .container_tuto_video {
+            display: flex;
+            flex-direction: column;
+            gap: 1em;
+            width: 45%;
+        }
+
+        .container_tuto_video_titreProfil a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .container_tuto_video_titreProfil a:hover {
+            text-decoration: underline;
+        }
+
+        .container_tuto_video_display {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .container_tuto_video_display_video img {
+            width: 253px;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .container_tuto_video_display_community {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5em;
+        }
+
+
+        .container_tuto_video_display_community_like button,
+        .container_tuto_video_display_community_comment button,
+        .container_tuto_video_display_community_share button {
+            border: unset;
+            background-color: unset;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .container_tuto_video_display_community_like button span,
+        .container_tuto_video_display_community_comment button span,
+        .container_tuto_video_display_community_share button span {
+            display: flex;
+            position: relative;
+            padding: 20px;
+            background-color: #33333313;
+            border-radius: 50px;
+            margin-bottom: 5px;
+        }
+
+        .container_tuto_video_display_community_like button span:hover,
+        .container_tuto_video_display_community_comment button span:hover,
+        .container_tuto_video_display_community_share button span:hover {
+            background-color: #33333344;
+        }
+
+        .container_tuto_video_display_community_like button strong,
+        .container_tuto_video_display_community_comment button strong,
+        .container_tuto_video_display_community_share button strong {
+            color: rgb(66, 66, 66);
+        }
+
+        .container_tuto_follow .btn-suivre {
+            padding: 10px;
+            width: 130px;
+            background-color: transparent;
+            border: 1px solid rgb(251, 188, 5);
+            font-size: 1em;
+            font-weight: 500;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .container_tuto_follow .btn-suivre:hover {
+            background-color: rgba(251, 189, 5, 0.055);
+        }
+    </style>
+
+    <div class="container_tuto">
+        <div class="container_tuto_photo">
+            <a href="/profilePage.html?user=${user.pseudo}">
+                <img src="/assets/img/people_smiling_lunching.png" height="50px" width="50px" alt="photo_profile">
+            </a>
+        </div>
+        <div class="container_tuto_video">
+            <div class="container_tuto_video_titreProfil">
+                <a href="/profilePage.html?user=${user.pseudo}">
+                    <h3>
+                        <slot name="user-pseudo">User pseudo</slot>
+                    </h3>
+                </a>
+
+                <h4>
+                    <slot name="user-name">User name</slot>
+                </h4>
+            </div>
+            <div class="container_tuto_video_description">
+                <span>
+                    <slot name="tuto-description">Tutorial description</slot>
+                </span>
+            </div>
+            <div class="container_tuto_video_music">
+                <span>
+                    <slot name="tuto-music">Tutorial music</slot>
+                </span>
+            </div>
+            <div class="container_tuto_video_display">
+                <div class="container_tuto_video_display_video">
+                    <img src="${user.videoLink}" alt="">
+                </div>
+                <div class="container_tuto_video_display_community">
+                    <div class="container_tuto_video_display_community_like">
+                        <button type="button" aria-label="Laisser un j'aime sur la vidéo" aria-pressed="false"
+                            class="btn_aime_video">
+                            <span class="img_coeur" style="color: rgb(22, 24, 35);">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-heart-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314z" />
+                                </svg>
+                            </span>
+                            <strong class="label_commu">
+                                <slot name="tuto-like">0</slot>
+                            </strong>
+                        </button>
+                    </div>
+                    <div class="container_tuto_video_display_community_comment">
+                        <button type="button" aria-label="Laisser un commentaire sur la vidéo" aria-pressed="false"
+                            class="btn_comment_video">
+                            <span class="img_comment" style="color: rgb(22, 24, 35);">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-chat-dots-fill" viewBox="0 0 16 16">
+                                    <path
+                                        d="M16 8c0 3.866-3.582 7-8 7a9.06 9.06 0 0 1-2.347-.306c-.584.296-1.925.864-4.181 1.234-.2.032-.352-.176-.273-.362.354-.836.674-1.95.77-2.966C.744 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7zM5 8a1 1 0 1 0-2 0 1 1 0 0 0 2 0zm4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0zm3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" />
+                                </svg>
+                            </span>
+                            <strong class="label_commu">
+                                <slot name="tuto-comment">0</slot>
+                            </strong>
+                        </button>
+                    </div>
+                    <div class="container_tuto_video_display_community_share">
+                        <button type="button" aria-label="Laisser un commentaire sur la vidéo" aria-pressed="false"
+                            class="btn_comment_video">
+                            <span class="img_comment" style="color: rgb(22, 24, 35);">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-share-fill" viewBox="0 0 16 16">
+                                    <path
+                                        d="M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5z" />
+                                </svg>
+                            </span>
+                            <strong class="label_commu">
+                                <slot name="tuto-share">0</slot>
+                            </strong>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="container_tuto_follow">
+            <button class="btn-suivre" type="button">Suivre</button>
+        </div>
+    </div>
+</template>

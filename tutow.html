@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Le Projet web</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/tutow.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ropa+Sans&display=swap" rel="stylesheet">
+    <script src="/js/tutow.js"></script>
+    <script src="/components/cookieConsentModal.js"></script>
+    <script src="/components/signInModal.js"></script>
+    <script src="/components/signUpModal.js"></script>
+    <script src="/components/header.js"></script>
+    <link rel="stylesheet" href="/css/modal.css">
+    <link rel="stylesheet" href="/css/footer.css">
+</head>
+
+<body>
+
+    <cookies-modal-component></cookies-modal-component>
+    <sign-in-modal-component></sign-in-modal-component>
+    <sign-up-modal-component></sign-up-modal-component>
+
+    <div id="modal_inscription" class="modal">
+        <div class="modal-content">
+
+            <a href="#" class="close" onclick="closeInscriptionModal()"></a>
+
+            <div class="modal_top">
+                <h2>Inscription</h2>
+                <div class="form_container">
+                    <div class="container_birth_date">
+                        <h4>Quelle est ta date de naissance ?</h4>
+                        <div class="container_birth_date_btn">
+
+                            <div class="dropdown">
+                                <button onclick="ShowDropDown('day_hover_dropdown')" class="dropbtn btn btn_day">
+                                    <div>
+                                        <span class="btn_day_value">Jour</span>
+                                    </div>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                                        <path
+                                            d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                                    </svg>
+                                </button>
+
+                                <div id="day_hover_dropdown" class="dropdown-content btn_day_hover">
+                                    <span onclick="toggleSendPhoneCode(event)">1</span>
+                                    <span onclick="toggleSendPhoneCode(event)">2</span>
+                                    <span onclick="toggleSendPhoneCode(event)">3</span>
+                                    <span onclick="toggleSendPhoneCode(event)">4</span>
+                                    <span onclick="toggleSendPhoneCode(event)">5</span>
+                                    <span onclick="toggleSendPhoneCode(event)">6</span>
+                                    <span onclick="toggleSendPhoneCode(event)">7</span>
+                                    <span onclick="toggleSendPhoneCode(event)">8</span>
+                                    <span onclick="toggleSendPhoneCode(event)">9</span>
+                                    <span onclick="toggleSendPhoneCode(event)">10</span>
+                                    <span onclick="toggleSendPhoneCode(event)">11</span>
+                                    <span onclick="toggleSendPhoneCode(event)">12</span>
+                                    <span onclick="toggleSendPhoneCode(event)">13</span>
+                                    <span onclick="toggleSendPhoneCode(event)">14</span>
+                                    <span onclick="toggleSendPhoneCode(event)">15</span>
+                                    <span onclick="toggleSendPhoneCode(event)">16</span>
+                                    <span onclick="toggleSendPhoneCode(event)">17</span>
+                                    <span onclick="toggleSendPhoneCode(event)">18</span>
+                                    <span onclick="toggleSendPhoneCode(event)">19</span>
+                                    <span onclick="toggleSendPhoneCode(event)">20</span>
+                                    <span onclick="toggleSendPhoneCode(event)">21</span>
+                                    <span onclick="toggleSendPhoneCode(event)">22</span>
+                                    <span onclick="toggleSendPhoneCode(event)">23</span>
+                                    <span onclick="toggleSendPhoneCode(event)">24</span>
+                                    <span onclick="toggleSendPhoneCode(event)">25</span>
+                                    <span onclick="toggleSendPhoneCode(event)">26</span>
+                                    <span onclick="toggleSendPhoneCode(event)">27</span>
+                                    <span onclick="toggleSendPhoneCode(event)">28</span>
+                                    <span onclick="toggleSendPhoneCode(event)">29</span>
+                                    <span onclick="toggleSendPhoneCode(event)">30</span>
+                                    <span onclick="toggleSendPhoneCode(event)">31</span>
+                                </div>
+                            </div>
+                            <div class="dropdown">
+                                <button onclick="ShowDropDown('month_hover_dropdown')" class="dropbtn btn btn_month">
+                                    <div>
+                                        <span class="btn_month_value">Mois</span>
+                                    </div>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                                        <path
+                                            d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                                    </svg>
+                                </button>
+                                <div id="month_hover_dropdown" class="dropdown-content btn_month_hover">
+                                    <span onclick="toggleSendPhoneCode(event)">janvier</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Février</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Mars</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Avril</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Mai</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Juin</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Juillet</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Aout</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Septembre</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Octobre</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Novembre</span>
+                                    <span onclick="toggleSendPhoneCode(event)">Décembre</span>
+                                </div>
+
+                            </div>
+                            <div class="dropdown">
+                                <button onclick="ShowDropDown('year_hover_dropdown')" class="dropbtn btn btn_year">
+                                    <div>
+                                        <span class="btn_year_value">Année</span>
+                                    </div>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                                        <path
+                                            d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                                    </svg>
+                                </button>
+                                <div id="year_hover_dropdown" class="dropdown-content btn_year_hover">
+                                    <span onclick="toggleSendPhoneCode(event)">1900</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1990</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1991</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1992</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1993</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1994</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1995</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1996</span>
+                                    <span onclick="toggleSendPhoneCode(event)">1997</span>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="birth_date_text">
+                            <span> Ta date de naissance ne sera pas affichée publiquement.</span>
+                        </div>
+                    </div>
+                    <div class="container_telephone">
+                        <div class="link_tel">
+                            <h4>Téléphone</h4>
+                            <a href="#" onclick="showEmailModalForm()">Inscription par e-mail</a>
+                        </div>
+                        <div class="container_telephone_inputs">
+                            <div class="phone_input">
+                                <div class="dropdown">
+                                    <button onclick="ShowDropDown('prefix_hover_dropdown')"
+                                        class="dropbtn btn phone_input_prefix">
+                                        <div>
+                                            <span class="btn_prefix_value">FR +33</span>
+                                        </div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-caret-down-fill" viewBox="0 0 16 16">
+                                            <path
+                                                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                                        </svg>
+                                    </button>
+
+                                    <div id="prefix_hover_dropdown" class="dropdown-content btn_prefix_hover">
+                                        <span onclick="toggleSendPhoneCode(event)">+33</span>
+                                        <span onclick="toggleSendPhoneCode(event)">+34</span>
+                                        <span onclick="toggleSendPhoneCode(event)">+35</span>
+                                        <span onclick="toggleSendPhoneCode(event)">+36</span>
+                                        <span onclick="toggleSendPhoneCode(event)">+37</span>
+                                        <span onclick="toggleSendPhoneCode(event)">+38</span>
+                                        <span onclick="toggleSendPhoneCode(event)">+39</span>
+                                    </div>
+                                </div>
+                                <div class="phone_input_numero">
+                                    <input class="code_phone" type="text" onchange="tapeInPhoneNumber(this.value)"
+                                        placeholder="Numéro de téléphone">
+                                </div>
+
+                            </div>
+                            <div class="code_phone_input">
+                                <input class="tutow_input code_phone" type="text"
+                                    placeholder="Saisir le code à 6 chiffres">
+                                <div class="envoyer_code" disabled>Envoyer un code</div>
+                            </div>
+                        </div>
+                        <div class="container_email_inputs">
+                            <input type="text" placeholder="Adresse e-mail" autocomplete="email" name="email"
+                                class="tutow_input tutow_input_text" value="" required>
+                            <input type="password" placeholder="Mot de passe" autocomplete="new-password"
+                                class="tutow_input tutow_input_mdp" value="" required>
+                            <div class="code_phone_input">
+                                <input class="tutow_input code_phone" type="text"
+                                    placeholder="Saisir le code à 6 chiffres">
+                                <div class="envoyer_code" disabled>Envoyer un code</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="modal-consent">
+                <p>En continuant, tu acceptes les
+                    <a target="_blank" rel="noopener noreferrer" href="#" class="link_conditions"> Conditions
+                        d'utilisation</a> de Tutow et confirmes avoir
+                    lu les <a target="_blank" rel="noopener noreferrer" href="#" class="link_legal">Politique de
+                        confidentialité</a> de Tutow.
+                </p>
+            </div>
+            <div class="modal_bottom">
+                <span>Tu as déjà un compte ?
+                    <a onclick="openSignInModal()">Connexion</a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <header-component></header-component>
+
+    <div class="search_tutow">
+        <div class="button_search">Search</div>
+        <input class="search_field" type="text"
+            placeholder="mode, fitness, art, jardinage, décoration, musique, voyage...">
+    </div>
+
+    <div class="page_container">
+        <div class="left"></div>
+        <div class="right">
+            <tutorial-component>
+                <h3 slot="user-pseudo">arierfhd</h3>
+                <h4 slot="user-name">alexandre morel</h4>
+                <div slot="tuto-video" class="container_tuto_video_display_video">
+                    <img src="https://images.pexels.com/photos/20943/pexels-photo.jpg?cs=srgb&dl=pexels-rene-asmussen-20943.jpg&fm=jpg"
+                        alt="link to the video">
+                </div>
+                <span slot="tuto-music">Tuto musique yeaaaah</span>
+            </tutorial-component>
+        </div>
+    </div>
+
+
+
+    <template id="tutorial-template">
+
+        <style>
+            .container_tuto {
+                display: flex;
+                gap: 1em;
+                width: 100%;
+                padding: 15px;
+                padding-bottom: 30px;
+                border-bottom: 1px solid rgba(218, 165, 32, 0.336);
+            }
+
+            .container_tuto_photo img {
+                border-radius: 50px;
+                object-fit: cover;
+                cursor: pointer;
+            }
+
+            .container_tuto_video {
+                display: flex;
+                flex-direction: column;
+                gap: 1em;
+                width: 45%;
+            }
+
+            .container_tuto_video_titreProfil a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .container_tuto_video_titreProfil a:hover {
+                text-decoration: underline;
+            }
+
+            .container_tuto_video_display {
+                display: flex;
+                justify-content: space-evenly;
+            }
+
+            .container_tuto_video_display_video img {
+                width: 253px;
+                height: 450px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            .container_tuto_video_display_community {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-end;
+                gap: 0.5em;
+            }
+
+
+            .container_tuto_video_display_community_like button,
+            .container_tuto_video_display_community_comment button,
+            .container_tuto_video_display_community_share button {
+                border: unset;
+                background-color: unset;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                cursor: pointer;
+            }
+
+            .container_tuto_video_display_community_like button span,
+            .container_tuto_video_display_community_comment button span,
+            .container_tuto_video_display_community_share button span {
+                display: flex;
+                position: relative;
+                padding: 20px;
+                background-color: #33333313;
+                border-radius: 50px;
+                margin-bottom: 5px;
+            }
+
+            .container_tuto_video_display_community_like button span:hover,
+            .container_tuto_video_display_community_comment button span:hover,
+            .container_tuto_video_display_community_share button span:hover {
+                background-color: #33333344;
+            }
+
+            .container_tuto_video_display_community_like button strong,
+            .container_tuto_video_display_community_comment button strong,
+            .container_tuto_video_display_community_share button strong {
+                color: rgb(66, 66, 66);
+            }
+
+            .container_tuto_follow .btn-suivre {
+                padding: 10px;
+                width: 130px;
+                background-color: transparent;
+                border: 1px solid rgb(251, 188, 5);
+                font-size: 1em;
+                font-weight: 500;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            .container_tuto_follow .btn-suivre:hover {
+                background-color: rgba(251, 189, 5, 0.055);
+            }
+        </style>
+
+        <div class="container_tuto">
+            <div class="container_tuto_photo">
+                <a href="/profilePage.html?user=${user.pseudo}">
+                    <img src="/assets/img/people_smiling_lunching.png" height="50px" width="50px" alt="photo_profile">
+                </a>
+            </div>
+            <div class="container_tuto_video">
+                <div class="container_tuto_video_titreProfil">
+                    <a href="/profilePage.html?user=${user.pseudo}">
+                        <slot name="user-pseudo">
+                            <h3>User pseudo</h3>
+                        </slot>
+                    </a>
+
+                    <h4>
+                        <slot name="user-name">User name</slot>
+                    </h4>
+                </div>
+                <div class="container_tuto_video_description">
+                    <span>
+                        <slot name="tuto-description">Tutorial description</slot>
+                    </span>
+                </div>
+                <div class="container_tuto_video_music">
+                    <span>
+                        <slot name="tuto-music">Tutorial music</slot>
+                    </span>
+                </div>
+                <div class="container_tuto_video_display">
+                    <slot name="tuto-video">
+                        <div class="container_tuto_video_display_video">
+                            <img src="https://www.shutterstock.com/image-vector/opened-empty-box-cute-frustrated-260nw-690994567.jpg"
+                                alt="link to the video">
+                        </div>
+                    </slot>
+                    <div class="container_tuto_video_display_community">
+                        <div class="container_tuto_video_display_community_like">
+                            <button type="button" aria-label="Laisser un j'aime sur la vidéo" aria-pressed="false"
+                                class="btn_aime_video">
+                                <span class="img_coeur" style="color: rgb(22, 24, 35);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-heart-fill" viewBox="0 0 16 16">
+                                        <path fill-rule="evenodd"
+                                            d="M8 1.314C12.438-3.248 23.534 4.735 8 15-7.534 4.736 3.562-3.248 8 1.314z" />
+                                    </svg>
+                                </span>
+                                <strong class="label_commu">
+                                    <slot name="tuto-like">0</slot>
+                                </strong>
+                            </button>
+                        </div>
+                        <div class="container_tuto_video_display_community_comment">
+                            <button type="button" aria-label="Laisser un commentaire sur la vidéo" aria-pressed="false"
+                                class="btn_comment_video">
+                                <span class="img_comment" style="color: rgb(22, 24, 35);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-chat-dots-fill" viewBox="0 0 16 16">
+                                        <path
+                                            d="M16 8c0 3.866-3.582 7-8 7a9.06 9.06 0 0 1-2.347-.306c-.584.296-1.925.864-4.181 1.234-.2.032-.352-.176-.273-.362.354-.836.674-1.95.77-2.966C.744 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7zM5 8a1 1 0 1 0-2 0 1 1 0 0 0 2 0zm4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0zm3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" />
+                                    </svg>
+                                </span>
+                                <strong class="label_commu">
+                                    <slot name="tuto-comment">0</slot>
+                                </strong>
+                            </button>
+                        </div>
+                        <div class="container_tuto_video_display_community_share">
+                            <button type="button" aria-label="Laisser un commentaire sur la vidéo" aria-pressed="false"
+                                class="btn_comment_video">
+                                <span class="img_comment" style="color: rgb(22, 24, 35);">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-share-fill" viewBox="0 0 16 16">
+                                        <path
+                                            d="M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5z" />
+                                    </svg>
+                                </span>
+                                <strong class="label_commu">
+                                    <slot name="tuto-share">0</slot>
+                                </strong>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="container_tuto_follow">
+                <button class="btn-suivre" type="button">Suivre</button>
+            </div>
+        </div>
+    </template>
+
+    <script src="/components/tutorial/tutorial.js"></script>
+    <script type="text/javascript" src="/countryPhonePrefix.js"></script>
+    <script src="/js/modal.js"></script>
+
+</body>
+
+</html>

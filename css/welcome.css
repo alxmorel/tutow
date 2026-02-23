@@ -1,0 +1,412 @@
+html,
+body {
+  font-size: 16px;
+  text-align: justify;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  letter-spacing: 1.5px;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  /* background-color: rgb(253, 213, 139); */
+  background-color: white;
+  margin-top: 90px;
+
+}
+
+.navbar a, .start_tutow a {
+  text-decoration: none;
+  color: black;
+}
+
+.navbar {
+  display: flex;
+  position: fixed;
+  width: 100vw;
+  top: 0;
+  height: 100px;
+  /* background-color: rgb(255, 206, 116); */
+  background-color: rgb(251, 188, 5);
+  z-index: 10000;
+}
+
+.navbar .home_title {
+  padding-left: 30px;
+  padding-right: 50px;
+  margin: 15px 0;
+  font-size: 4em;
+  font-weight: 500;
+  font-family: 'Ropa Sans', sans-serif;
+}
+
+.sub_text {
+  background-color: white;
+  line-height: 1.3em;
+  text-align: left;
+  margin: 35px 0px;
+  padding: 0px 0px 0px 30px;
+  font-size: 1.3em;
+  width: 600px;
+}
+
+.navbar .google_signIn {
+  position: absolute;
+  top: 30px;
+  right: 10px;
+}
+
+.navbar .google_signIn .small {
+  display: none;
+}
+
+/* End Nav Section */
+
+/*Search bar */
+
+.search_tutow {
+  position: absolute;
+  display: flex;
+  top: 100px;
+  left: 0;
+  width: 100vw;
+}
+
+.button_search {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 10%;
+  min-width: 100px;
+  background-color: rgb(0, 0, 0);
+  color: white;
+  font-size: 1.3em;
+  padding: 10px 30px;
+  text-align: center;
+  height: 31px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button_search:hover {
+  background-color: #e0e0e0;
+  color: black;
+  font-weight: 800;
+}
+
+.search_field {
+  font-size: 1.5em;
+  padding: 0px 10px;
+  width: 90%;
+  height: 50px;
+  border-top: unset;
+  border-left: unset;
+  border-right: unset;
+  border-color: #e0e0e0;
+  color: rgb(36, 36, 36);
+  letter-spacing: 1.8px;
+}
+
+.search_field::placeholder {
+  font-size: 0.8em;
+}
+
+/* End search bar */
+
+.start_tutow{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 70px;
+  padding-top: 10px;
+}
+
+.btn_go_tuto {
+  width: 200px;
+  padding: 20px;
+  color: white;
+  border-radius: 5px;
+  background-color: rgb(0, 0, 0);
+  cursor: pointer;
+  transition: all .3s ease;
+  text-align: center;
+}
+
+.btn_go_tuto:hover {
+  width: 300px;
+  color: black;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: rgb(255, 255, 255);
+}
+
+section h2 {
+  margin: 50px;
+}
+
+.section_pitch {
+  width: 100vw;
+  height: 110vh;
+  border-radius: 15px;
+  font-size: 1.2em;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.section_pitch img {
+  margin: 30px;
+  width: 50vw;
+  border-radius: 15px;
+}
+
+
+.section_pitch p {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.555);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+#pitch1 img {
+  position: absolute;
+  top: 45vh;
+  left: 5vw;
+}
+
+#pitch1 p {
+  top: 36vh;
+  width: 50vh;
+  right: 15vw;
+}
+
+#pitch2 img {
+  position: absolute;
+  top: 130vh;
+  right: 10vw;
+}
+
+#pitch2 p {
+  top: 114vh;
+  left: 5vw;
+  width: 40vw;
+}
+
+#pitch3 img {
+  position: absolute;
+  top: 240vh;
+  left: 25vw;
+}
+
+#pitch3 p {
+  top: 222vh;
+  width: 60vw;
+  right: 23vw;
+}
+
+.pitch4_imgs {
+  display: flex;
+  margin: 30px;
+  width: 95vw;
+}
+
+#pitch4 .pitch4_imgs div {
+  width: 23vw;
+  height: 600px;
+  margin: 0 10px;
+  object-fit: cover;
+  background-position: center top;
+  background-size: auto 100%;
+  flex-grow: 1;
+  transition: width 300ms ease;
+  border-radius: 15px;
+}
+
+#pitch4 .pitch4_imgs div:hover {
+  width: 50%;
+}
+
+#pitch4__img2 {
+  width: 200px;
+}
+
+#pitch4__img3 {
+  width: 200px;
+}
+
+#pitch4__img4 {
+  width: 200px;
+}
+
+#pitch4 p {
+  top: 345vh;
+  width: 80vw;
+  right: 7vw;
+}
+
+#pitch5 img {
+  position: absolute;
+  top: 400vh;
+  right: 10vw;
+}
+
+#pitch5 p {
+  top: 490vh;
+  width: 80vw;
+  left: 10vw;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100vw;
+  text-align: center;
+  color: white;
+  /* background-color: rgba(119, 101, 68, 0.651); */
+  background-color: black;
+}
+
+footer p {
+  padding: 0px 30px;
+}
+
+.footer-network {
+  font-size: 1.3em;
+}
+
+footer ul {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 0;
+  width: 100vw;
+}
+
+footer ul li {
+  list-style-type: none;
+  margin: 15px;
+}
+
+ul li a {
+  /* text-decoration: none; */
+  color: white;
+}
+
+.footer-legal {}
+
+#modalBtn {
+  margin-top: 150px;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100000;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.116);
+}
+
+/* Modal Content */
+.modal-content {
+  position: absolute;
+  top: auto;
+  left: auto;
+  right: auto;
+  bottom: 0;
+  background-color: #fefefe;
+  margin-right: 0;
+  margin-left: 0;
+  padding: 5px 20px;
+  width: 100%;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border: unset;
+  text-align: center;
+}
+
+.modal-btn-bottom {
+  margin-top: 0px;
+}
+
+.modal-btn-bottom span {
+  margin-right: 50px;
+  cursor: pointer;
+}
+
+.modal-btn-bottom span:hover,
+.modal-btn-bottom span:focus {
+  color: rgb(180, 180, 180);
+  cursor: pointer;
+}
+
+.modal-btn-bottom .btn-allow {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 5px;
+  border: 1px solid #e0e0e0;
+  font-size: 1.2em;
+}
+
+/* The Close Button */
+.modal-btn-bottom .btn-allow:hover {
+  background-color: rgba(119, 101, 68, 0.651);
+  color: white;
+}
+
+@media (max-width: 1200px) {
+
+  .navbar .google_signIn .large {
+    display: none;
+  }
+
+  .navbar .google_signIn .small {
+    display: block;
+  }
+
+  .section_pitch {
+    font-size: 1em;
+  }
+
+  .section_pitch img {
+    width: 80vw;
+  }
+
+  #pitch1 img {
+    left: 5vw;
+  }
+
+  #pitch2 img {
+    top: 125vh;
+    left: 5vw;
+  }
+
+  #pitch3 img {
+    top: 225vh;
+    left: 5vw;
+  }
+
+  #pitch1 p {
+    top: 35vh;
+    width: 80vw;
+    left: 5vw;
+  }
+
+  #pitch2 p {
+    top: 110vh;
+    left: 5vw;
+    width: 80vw;
+  }
+
+  #pitch3 p {
+    top: 210vh;
+    width: 80vw;
+    left: 5vw;
+  }
+
+}
